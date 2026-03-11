@@ -1,0 +1,22 @@
+{
+  "name": "apollo-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Apollo.io API — people search, company search, enrichment, and more",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "apollo-mcp": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": ["mcp", "apollo", "sales", "prospecting", "lead-generation"],
+  "author": "xplainable",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.0.0",
+    "undici": "^6.0.0",
+    "zod": "^3.22.0"
+  }
+}
